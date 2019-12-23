@@ -3,13 +3,15 @@
 This subcommand loads a Turing machine from a file and outputs the definition for the same in [DOT](https://www.graphviz.org/doc/info/lang.html), a language that ships with [Graphviz](https://www.graphviz.org/)
 
 ```
-Graph a Turing Machine
+usage: alan graph [-h] [-f FILENAME] definition
 
-Usage:
-  alan graph file [flags]
+positional arguments:
+  definition            path to definition file
 
-Flags:
-  -h, --help   help for graph
+optional arguments:
+  -h, --help            show this help message and exit
+  -f FILENAME, --filename FILENAME
+                        path to save graph
 ```
 
 ## Example
