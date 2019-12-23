@@ -1,20 +1,17 @@
 Summon Alan using the command `alan`.
 
 ```
-A programming language for designing Turing Machines
+usage: alan [-h] {run,graph} ...
 
-Usage:
-  alan [command]
+A programming langauge for designing Turing Machines
 
-Available Commands:
-  graph       Graph a Turing Machine
-  help        Help about any command
-  run         Run a Turing Machine
+positional arguments:
+  {run,graph}
+    run        run machine on tape
+    graph      graph machine
 
-Flags:
-  -h, --help   help for alan
-
-Use "alan [command] --help" for more information about a command.
+optional arguments:
+  -h, --help   show this help message and exit
 ```
 
 ## Subcommands
